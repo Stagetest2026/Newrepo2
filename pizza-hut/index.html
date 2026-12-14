@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Pizza Hut concept website: order hand-tossed pizzas, sides and desserts for pickup or delivery." />
+    <title>Pizza Hut — Concept Site</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="notice" role="note">Unofficial concept website. Not affiliated with Pizza Hut or Yum! Brands. No orders are placed.</div>
+
+    <header class="site-header">
+      <div class="container nav">
+        <a href="#top" class="brand">Pizza<span>Hut</span></a>
+        <nav class="nav-links" aria-label="Primary">
+          <a href="#menu">Menu</a>
+          <a href="#deals">Deals</a>
+          <a href="#locations">Locations</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <button class="cart-button" id="cart-toggle" type="button" aria-expanded="false" aria-controls="cart">
+          Cart <span id="cart-count">0</span>
+        </button>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="container hero-inner">
+          <div>
+            <p class="eyebrow">Hand-tossed, baked fresh</p>
+            <h1>Pizza night, sorted.</h1>
+            <p class="lead">Pick your favourite pizza, add sides and dessert, and choose pickup or delivery.</p>
+            <div class="hero-actions">
+              <a href="#menu" class="btn btn-primary">Order now</a>
+              <a href="#deals" class="btn btn-ghost">See deals</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="deals" class="section">
+        <div class="container">
+          <h2>This week's deals</h2>
+          <p class="section-intro">Placeholder offers for the concept. Prices are illustrative.</p>
+          <div class="grid">
+            <article class="card deal">
+              <h3>Large two-topping</h3>
+              <p>Any large pizza with two toppings, served with garlic bread.</p>
+              <p class="price">$14.99</p>
+            </article>
+            <article class="card deal">
+              <h3>Family bundle</h3>
+              <p>Two large pizzas, a side and a 2-litre drink.</p>
+              <p class="price">$29.99</p>
+            </article>
+            <article class="card deal">
+              <h3>Lunch special</h3>
+              <p>Personal pan pizza and a drink, weekdays 11am to 2pm.</p>
+              <p class="price">$7.99</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="menu" class="section section-alt">
+        <div class="container">
+          <h2>Menu</h2>
+          <p class="section-intro">Add items to your cart to build an order.</p>
+          <div class="menu" id="menu-items"></div>
+        </div>
+      </section>
+
+      <section id="locations" class="section">
+        <div class="container">
+          <h2>Find a restaurant</h2>
+          <p class="section-intro">Sample locations for the concept.</p>
+          <div class="grid">
+            <article class="card">
+              <h3>Downtown</h3>
+              <p>12 Market Street<br />Open 11am to 11pm daily</p>
+            </article>
+            <article class="card">
+              <h3>Riverside</h3>
+              <p>88 Harbour Road<br />Open 11am to midnight daily</p>
+            </article>
+            <article class="card">
+              <h3>Westfield</h3>
+              <p>240 Park Avenue<br />Open 12pm to 10pm daily</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section section-alt">
+        <div class="container narrow">
+          <h2>Contact us</h2>
+          <p class="section-intro">Questions, catering or feedback? Send us a message.</p>
+          <form class="contact-form" id="contact-form" novalidate>
+            <label>
+              Name
+              <input type="text" name="name" required autocomplete="name" />
+            </label>
+            <label>
+              Email
+              <input type="email" name="email" required autocomplete="email" />
+            </label>
+            <label>
+              Message
+              <textarea name="message" rows="4" required></textarea>
+            </label>
+            <button type="submit" class="btn btn-primary">Send message</button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <aside id="cart" class="cart" aria-label="Your order" hidden>
+      <div class="cart-header">
+        <h2>Your order</h2>
+        <button type="button" class="icon-button" id="cart-close" aria-label="Close cart">&times;</button>
+      </div>
+      <ul class="cart-items" id="cart-items"></ul>
+      <p class="cart-total">Total: <strong id="cart-total">$0.00</strong></p>
+      <button type="button" class="btn btn-primary btn-block" id="checkout">Checkout (demo)</button>
+      <p class="form-status" id="cart-status" role="status" aria-live="polite"></p>
+    </aside>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>&copy; <span id="year"></span> Pizza Hut concept site. Unofficial.</p>
+        <p><a href="#top">Back to top</a></p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
