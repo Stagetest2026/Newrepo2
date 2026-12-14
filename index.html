@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Revolte is an AI software-engineering agent that explores your codebase, plans changes, builds and verifies them with you." />
+    <title>Revolte — AI software engineering agent</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav">
+        <a href="#top" class="brand">Revolte<span>.ai</span></a>
+        <nav class="nav-links" aria-label="Primary">
+          <a href="#features">Features</a>
+          <a href="#how">How it works</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <a href="#contact" class="btn btn-small">Get early access</a>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="container">
+          <p class="eyebrow">AI software engineering agent</p>
+          <h1>Ship changes to your codebase, <span class="accent">with an agent that works like a teammate.</span></h1>
+          <p class="lead">
+            Revolte reads your project, explains how it works, plans the change, builds it and checks
+            the result. You stay in control of every step.
+          </p>
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary">Get early access</a>
+            <a href="#how" class="btn btn-ghost">See how it works</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="features" class="section">
+        <div class="container">
+          <h2>Everything from reading code to shipping it</h2>
+          <p class="section-intro">One agent that covers the whole engineering loop, in your repository and your terminal.</p>
+          <div class="grid">
+            <article class="card">
+              <h3>Explore and explain</h3>
+              <p>Ask how a feature works, where a bug could come from, or how data flows through the system. Get answers with file references.</p>
+            </article>
+            <article class="card">
+              <h3>Plan before it builds</h3>
+              <p>For larger changes, Revolte drafts an implementation plan with steps, scope and risks. Nothing changes until you approve it.</p>
+            </article>
+            <article class="card">
+              <h3>Build and fix</h3>
+              <p>Implements the change, runs your type checks, linters and tests, and fixes what fails before reporting back.</p>
+            </article>
+            <article class="card">
+              <h3>Review and test</h3>
+              <p>Reviews diffs for real defects, with each finding verified, and adds tests that follow your project's own setup.</p>
+            </article>
+            <article class="card">
+              <h3>Live preview</h3>
+              <p>Run the app in a sandbox at a public URL, so you can see and try the result before you commit.</p>
+            </article>
+            <article class="card">
+              <h3>Safe by default</h3>
+              <p>Destructive or outward-facing actions need your confirmation. Your uncommitted work is never discarded without asking.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="how" class="section section-alt">
+        <div class="container">
+          <h2>How it works</h2>
+          <p class="section-intro">Three steps from a question to a reviewed change.</p>
+          <ol class="steps">
+            <li>
+              <span class="step-num">1</span>
+              <h3>Connect your repository</h3>
+              <p>Revolte works in a sandbox with a copy of your project on its own branch.</p>
+            </li>
+            <li>
+              <span class="step-num">2</span>
+              <h3>Describe the goal</h3>
+              <p>Say what you want in plain words. Revolte asks only when a choice would change the outcome.</p>
+            </li>
+            <li>
+              <span class="step-num">3</span>
+              <h3>Review and save</h3>
+              <p>Read the summary, the verification results and the diff. Then save the commit from the app.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section id="pricing" class="section">
+        <div class="container">
+          <h2>Simple pricing</h2>
+          <p class="section-intro">Start free while we are in early access. Pricing below is a placeholder until launch.</p>
+          <div class="pricing">
+            <article class="plan">
+              <h3>Starter</h3>
+              <p class="price">Free</p>
+              <ul>
+                <li>Explore and explain your code</li>
+                <li>Plan and build small changes</li>
+                <li>Community support</li>
+              </ul>
+              <a href="#contact" class="btn btn-ghost">Join the waitlist</a>
+            </article>
+            <article class="plan plan-featured">
+              <h3>Team</h3>
+              <p class="price">Coming soon</p>
+              <ul>
+                <li>Everything in Starter</li>
+                <li>Live previews for every branch</li>
+                <li>Shared review and approval rules</li>
+                <li>Priority support</li>
+              </ul>
+              <a href="#contact" class="btn btn-primary">Talk to us</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section section-alt">
+        <div class="container narrow">
+          <h2>Get early access</h2>
+          <p class="section-intro">Tell us a little about your team and we will be in touch.</p>
+          <form class="contact-form" id="contact-form" novalidate>
+            <label>
+              Work email
+              <input type="email" name="email" required autocomplete="email" />
+            </label>
+            <label>
+              What do you build?
+              <textarea name="message" rows="4"></textarea>
+            </label>
+            <button type="submit" class="btn btn-primary">Request access</button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>&copy; <span id="year"></span> Revolte.ai. All rights reserved.</p>
+        <p><a href="#top">Back to top</a></p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
